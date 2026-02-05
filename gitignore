@@ -1,0 +1,13 @@
+# Password Manager - Don't commit these!
+secret.key
+passwords.json
+*.encrypted
+
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
